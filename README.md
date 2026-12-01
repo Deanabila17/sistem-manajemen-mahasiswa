@@ -53,3 +53,17 @@ Akses http://localhost:5000/mahasiswa
 
 ## Pengujian
 Pengujian API dilakukan menggunakan Postman dengan metode GET, POST, PUT, dan DELETE.
+
+## Dokumentasi Pengujian API
+
+Pengujian aplikasi dilakukan menggunakan Postman untuk memastikan seluruh fitur REST API berjalan dengan baik.
+
+Pengujian meliputi:
+1. GET untuk menampilkan data mahasiswa.
+2. POST untuk menambahkan data mahasiswa.
+3. PUT untuk mengubah data mahasiswa.
+4. DELETE untuk menghapus data mahasiswa.
+5. Pengujian kesalahan input dengan HTTP 400.
+6. Pengujian data yang tidak ditemukan dengan HTTP 404.
+
+Aplikasi juga berhasil dijalankan menggunakan Docker dengan port 5000.
